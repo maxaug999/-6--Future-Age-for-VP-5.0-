@@ -9,6 +9,7 @@
 			<Strategy>TXT_KEY_ERA_FW_FUTURE_STRATEGY</Strategy>
 			<ArtPrefix>FW_FUTURE</ArtPrefix>
 			<SplashScreen>ERA_FW_Future.dds</SplashScreen>
+			<EraSplashImage>ERA_FW_Future.dds</EraSplashImage>
 			<NoGoodies>true</NoGoodies>
 			<NoBarbUnits>true</NoBarbUnits>
 			<NoReligion>true</NoReligion>
@@ -23,7 +24,7 @@
 			<FreePopulation>4</FreePopulation>
 			<LaterEraBuildingConstructMod>0</LaterEraBuildingConstructMod>
 			<StartPercent>80</StartPercent>
-			<BuildingMaintenancePercent>40</BuildingMaintenancePercent>
+			<BuildingMaintenancePercent>42</BuildingMaintenancePercent>
 			<GrowthPercent>50</GrowthPercent>
 			<TrainPercent>18</TrainPercent>
 			<ConstructPercent>21</ConstructPercent>
@@ -33,16 +34,18 @@
 			<ImprovementPercent>60</ImprovementPercent>
 			<GreatPeoplePercent>60</GreatPeoplePercent>
 			<CulturePercent>60</CulturePercent>
-			<TradeRouteFoodBonusTimes100>350</TradeRouteFoodBonusTimes100>
-			<TradeRouteProductionBonusTimes100>350</TradeRouteProductionBonusTimes100>
+			<TradeRouteFoodBonusTimes100>1250</TradeRouteFoodBonusTimes100>
+			<TradeRouteProductionBonusTimes100>1250</TradeRouteProductionBonusTimes100>
 			<EventChancePerTurn>10</EventChancePerTurn>
-			<SpiesGrantedForPlayer>1</SpiesGrantedForPlayer>
+			<SpiesGrantedForPlayer>0</SpiesGrantedForPlayer>
 			<SpiesGrantedForEveryone>0</SpiesGrantedForEveryone>
 			<FaithCostMultiplier>500</FaithCostMultiplier>
-			<DiploEmphasisReligion>0</DiploEmphasisReligion>
-			<DiploEmphasisLatePolicies>7</DiploEmphasisLatePolicies>
+			<DiploEmphasisReligion>1</DiploEmphasisReligion>
+			<DiploEmphasisLatePolicies>8</DiploEmphasisLatePolicies>
 			<LeaguePercent>100</LeaguePercent>
-			<WarmongerPercent>100</WarmongerPercent>
+			<WarmongerPercent>120</WarmongerPercent>
+			<UnitSupplyBase>7</UnitSupplyBase>
+			<SpecialistExtraFoodCost>9</SpecialistExtraFoodCost>
 			<SoundtrackSpace>40</SoundtrackSpace>
 			<FirstSoundtrackFirst>false</FirstSoundtrackFirst>
 			<CityBombardEffectTag>CITY_BOMBARD_LATE</CityBombardEffectTag>

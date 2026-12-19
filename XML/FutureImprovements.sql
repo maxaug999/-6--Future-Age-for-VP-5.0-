@@ -189,10 +189,10 @@ WHERE TechType = 'TECH_ROBOTICS'
 INSERT INTO Improvement_TechYieldChanges
 	(ImprovementType, TechType, YieldType, Yield)
 VALUES
-	('IMPROVEMENT_MINE', 		'TECH_ROBOTICS', 	'YIELD_PRODUCTION', 	1),
-	('IMPROVEMENT_FARM', 		'TECH_ROBOTICS', 	'YIELD_FOOD', 			1),
-	('IMPROVEMENT_PASTURE', 	'TECH_ROBOTICS', 	'YIELD_FOOD', 			1),
-	('IMPROVEMENT_EKI', 			'TECH_ROBOTICS', 	'YIELD_PRODUCTION', 	1);
+	('IMPROVEMENT_MINE', 		'TECH_ROBOTICS', 	'YIELD_PRODUCTION', 	2),
+	('IMPROVEMENT_FARM', 		'TECH_ROBOTICS', 	'YIELD_FOOD', 			2),
+	('IMPROVEMENT_PASTURE', 	'TECH_ROBOTICS', 	'YIELD_FOOD', 			2),
+	('IMPROVEMENT_EKI', 			'TECH_ROBOTICS', 	'YIELD_PRODUCTION', 	2);
 
 INSERT INTO Building_ImprovementYieldChanges
 	(BuildingType, 	   				ImprovementType, 							YieldType, 			Yield)

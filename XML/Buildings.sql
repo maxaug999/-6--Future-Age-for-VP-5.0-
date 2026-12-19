@@ -318,10 +318,10 @@ WHERE Type = 'BUILDING_FW_ONLINE_SCHOOL';
 ----------------------------------------------
 -- Police Station (vp 4.4 changed)
 ----------------------------------------------
-UPDATE Buildings
-SET SpySecurityModifierPerXPop = 90, -- ESPIONAGE_SECURITY_PER_POPULATION_BUILDING_SCALER = 360, so 90/360 gives 1 per 4 population in city
-	GoldMaintenance = 10
-WHERE Type = 'BUILDING_POLICE_STATION';
+-- UPDATE Buildings
+-- SET SpySecurityModifierPerXPop = 90, -- ESPIONAGE_SECURITY_PER_POPULATION_BUILDING_SCALER = 360, so 90/360 gives 1 per 4 population in city
+-- 	GoldMaintenance = 10
+-- WHERE Type = 'BUILDING_POLICE_STATION';
 ----------------------------------------------
 -- Cyberpolice
 ----------------------------------------------

@@ -2228,6 +2228,7 @@
 			<Moves>4</Moves>
 			<PurchaseCooldown>1</PurchaseCooldown>
 			<CombatClass>UNITCOMBAT_MELEE</CombatClass>
+			<ExtraMaintenanceCost>5</ExtraMaintenanceCost>
 			<Domain>DOMAIN_LAND</Domain>
 			<DefaultUnitAI>UNITAI_ATTACK</DefaultUnitAI>
 			<Description>TXT_KEY_UNIT_FW_HYDRA</Description>
